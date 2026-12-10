@@ -1,0 +1,2 @@
+# Tiny RLE
+RLE encoder.
