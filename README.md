@@ -1,2 +1,2 @@
 # Tiny RLE
-RLE encoder.
+Node 22 run-length encoder.
